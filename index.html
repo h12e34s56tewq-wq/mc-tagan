@@ -160,7 +160,16 @@
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero-bg{animation:none;transform:none}}
 
+  .videos{background:var(--bg-2)}
+  .vids{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:18px;margin-top:8px}
+  .vids figure{margin:0}
+  .vid-main{grid-row:span 2}
+  .vids video{width:100%;aspect-ratio:16/9;display:block;border-radius:14px;background:#000;object-fit:cover}
+  .vids figcaption{margin-top:8px;font-size:14px;color:var(--muted,#6b6b6b)}
+  .vids figcaption b{color:var(--navy);margin-right:8px}
   @media (max-width:900px){
+    .vids{grid-template-columns:1fr}
+    .vid-main{grid-row:auto}
     section{padding:72px 0}
     .navlinks{display:none}
     .about .wrap{grid-template-columns:1fr;gap:44px}
@@ -200,6 +209,7 @@
     <ul class="navlinks">
       <li><a href="#about">關於我</a></li>
       <li><a href="#experience">主持經歷</a></li>
+      <li><a href="#videos">主持影片</a></li>
       <li><a href="#pricing">報價</a></li>
       <li><a href="#contact">聯絡</a></li>
     </ul>
@@ -215,7 +225,7 @@
     <div class="name"><b>主持人 懷德</b><span>TAGAN</span></div>
     <div class="btns">
       <a class="btn btn-amber" href="#contact">洽詢檔期</a>
-      <a class="btn btn-ghost" href="#experience">看主持經歷</a>
+      <a class="btn btn-ghost" href="#videos">看主持影片</a>
     </div>
   </div>
 </header>
@@ -277,6 +287,30 @@
       <figure class="g5"><img src="img/lecture-workshop.jpg" alt="身心靈工作坊授課" loading="lazy" style="object-position:30% 50%"><figcaption>工作坊</figcaption></figure>
       <figure class="g6"><img src="img/host-corporate.jpg" alt="企業活動主持，台下來賓大笑" loading="lazy" style="object-position:58% 45%"><figcaption>企業活動</figcaption></figure>
       <figure class="g7"><img src="img/lecture-hall.jpg" alt="座無虛席的大型講座" loading="lazy" style="object-position:50% 45%"><figcaption>百人講座</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="videos" id="videos">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Videos</div>
+      <h2>主持<em>花絮影片</em></h2>
+      <p class="intro">照片看不出節奏和語氣，直接看看我在現場怎麼主持。</p>
+    </div>
+    <div class="vids reveal">
+      <figure class="vid-main">
+        <video controls preload="none" playsinline poster="video/wedding2.jpg"><source src="video/wedding2.mp4" type="video/mp4"></video>
+        <figcaption><b>婚禮主持</b>戶外婚禮完整片段（2 分 40 秒）</figcaption>
+      </figure>
+      <figure>
+        <video controls preload="none" playsinline poster="video/event.jpg"><source src="video/event.mp4" type="video/mp4"></video>
+        <figcaption><b>活動主持</b>講座活動片段（31 秒）</figcaption>
+      </figure>
+      <figure>
+        <video controls preload="none" playsinline poster="video/wedding1.jpg"><source src="video/wedding1.mp4" type="video/mp4"></video>
+        <figcaption><b>婚禮主持</b>精華片段（14 秒）</figcaption>
+      </figure>
     </div>
   </div>
 </section>
